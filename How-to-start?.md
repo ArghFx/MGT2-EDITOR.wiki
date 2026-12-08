@@ -52,8 +52,6 @@ git clone https://github.com/ArghFx/MGT2-EDITOR
 cd MGT2-EDITOR
 ```
 
-*(Optional: Open `Cargo.toml` and the `src/` folder in a text editor before compiling to verify there is no network code or unwanted dependencies.)*
-
 ## 3. Compile Your Chosen Edition
 Run the build command for the edition you want. The first build will take a few minutes while Cargo downloads and compiles dependencies.
 
