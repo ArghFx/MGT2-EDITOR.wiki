@@ -1,3 +1,4 @@
+# If you just want the app no compile needed:
 1. Download and Extract
 
     Go to the ArghFx/MGT2-EDITOR
@@ -6,7 +7,7 @@
     Download the latest archive for your OS (.zip file for Windows).
     Extract the zip file into a new folder somewhere easy to find, like your Desktop or Documents.
 
-2. Run the App
+## 2. Run the App
 Open the extracted folder and double-click the version you want:
 
     mgt2-editor (Recommended): Standard version with the full interface, staff editor, and automatic backups.
@@ -14,7 +15,7 @@ Open the extracted folder and double-click the version you want:
     mgt2-lite: Stripped-down version for quick number edits only.
 
 (Note: Because this is an indie tool without a paid Microsoft certificate, Windows SmartScreen might pop up a "Windows protected your PC" warning. Click More info -> Run anyway.)
-3. Connect Your Save Folder
+## 3. Connect Your Save Folder
 
     On first launch, the app will ask to locate your Mad Games Tycoon 2 save folder. Let it auto-detect it.
     If auto-detect fails, point it manually to:
@@ -22,7 +23,7 @@ Open the extracted folder and double-click the version you want:
         Linux (Proton): <SteamLibrary>/steamapps/compatdata/1342330/pfx/drive_c/users/steamuser/AppData/LocalLow/Eggcode/Mad Games Tycoon 2/
         macOS: ~/Library/Application Support/Eggcode/Mad Games Tycoon 2/
 
-4. Make Your First Edit Safely
+## 4. Make Your First Edit Safely
 
     Launch Mad Games Tycoon 2 and load into your game (keeping the game open prevents Steam Cloud from overwriting your edits when you boot up).
     Alt-Tab to the editor and click your save slot (savegame0.sav is the autosave; savegame1.sav through savegame20.sav are your manual slots).
