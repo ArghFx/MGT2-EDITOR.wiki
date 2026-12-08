@@ -1,5 +1,5 @@
 # If you just want the app no compile needed:
-1. Download and Extract
+## 1. Download and Extract
 
     Go to the ArghFx/MGT2-EDITOR
     repository https://github.com/ArghFx/MGT2-EDITOR
