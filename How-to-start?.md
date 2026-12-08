@@ -48,7 +48,7 @@ Restart your terminal after installing so `cargo` and `git` are recognized.
 Open your terminal (Command Prompt, PowerShell, or Bash), navigate to your projects folder, and clone the repository:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/ArghFx/MGT2-EDITOR
 cd MGT2-EDITOR
 ```
 
